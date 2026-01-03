@@ -1,0 +1,20 @@
+* EXCEPTION:
+* ERROR - :render_game_complete_screen method missing on ~Game~.
+
+#+begin_src ~Game#inspect~
+#<Game:0x1cbe436d090 @game_state=:completed, @inputs=#<GTK::Inputs:0x1cbe4384010>, @gtk=#<GTK::Runtime:0x1cb9cafe3a0>, @args=#<GTK::Args:0x1cbe4384070>>
+#+end_src ~Game#inspect~
+
+** Did you mean?
+Here's a list of methods that kind of look like :render_game_complete_screen.
+*** :render_level
+*** :render_start_screen
+
+The method named
+  :render_game_complete_screen
+doesn't exist on [Game, #<Class:#<Game:0x1cbe436d090>>, AttrGTK].
+
+(suggestions above)
+** Backtrace:
+*** app/game.rb:43:in tick
+*** app/main.rb:6:in tick
